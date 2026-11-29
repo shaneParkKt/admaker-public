@@ -41,6 +41,13 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 새 버전이 나올 때마다 아래에 변경 사항이 자동으로 추가됩니다 (최근 10개). 전체 기록은 [Releases](https://github.com/shaneParkKt/admaker-public/releases)에서 볼 수 있습니다.
 
 <!-- releases:start -->
+### 1.14.1 (2026-11-30)
+
+[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.1)
+
+#### 기타
+- 안정성 개선 및 버그 수정
+
 ### 1.14.0 (2026-11-29)
 
 [다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.0)
@@ -138,13 +145,6 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 - 예전 생성 모델 목록 캐시 때문에 텍스트→3D 모델 선택이 안 보이던 문제
 - Blender MCP 연결돼도 열린 Blender를 안 쓰고 blender -b로 돌던 문제
 - Blender 렌더는 항상 GPU 먼저 (GPU 없으면 CPU 전에 멈추고 묻기)
-
-### 1.12.3 (2026-11-26)
-
-[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.12.3)
-
-#### 기타
-- 안정성 개선 및 버그 수정
 <!-- releases:end -->
 
 ## 라이선스
