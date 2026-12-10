@@ -41,6 +41,13 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 새 버전이 나올 때마다 아래에 변경 사항이 자동으로 추가됩니다 (최근 10개). 전체 기록은 [Releases](https://github.com/shaneParkKt/admaker-public/releases)에서 볼 수 있습니다.
 
 <!-- releases:start -->
+### 1.14.4 (2026-12-10)
+
+[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.4)
+
+#### 버그 수정
+- MCP 바로 올리기는 SNS 업로드 창으로 + 바뀐 프로젝트는 새로 만들어 올리기
+
 ### 1.14.3 (2026-12-10)
 
 [다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.3)
@@ -124,13 +131,6 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 - 오래된 앱 실행 차단을 없애고 자동 업데이트로만 업데이트
 - 헤더 MCP 메뉴를 APP으로 바꾸고 버전 표기 + 지금 업데이트(강제 업데이트) 추가
 - 헤더 앱 메뉴를 Admaker로 바꾸고 맨 앞(파일 왼쪽)으로 이동
-
-### 1.13.1 (2026-11-26)
-
-[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.13.1)
-
-#### 기타
-- 안정성 개선 및 버그 수정
 <!-- releases:end -->
 
 ## 라이선스
