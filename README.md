@@ -41,6 +41,14 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 새 버전이 나올 때마다 아래에 변경 사항이 자동으로 추가됩니다 (최근 10개). 전체 기록은 [Releases](https://github.com/shaneParkKt/admaker-public/releases)에서 볼 수 있습니다.
 
 <!-- releases:start -->
+### 1.14.5 (2026-12-11)
+
+[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.5)
+
+#### 새 기능
+- Sculta(무료) 3D 모델 만들기 — 고른 뒤 설치, 판단 기준
+- 비슷한 도구를 action 하나로 합치고 화면 보조 도구는 app 묶음으로 — ad 묶음 100 → 76개
+
 ### 1.14.4 (2026-12-10)
 
 [다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.4)
@@ -122,15 +130,6 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 #### 새 기능
 - 작업 폴더에 3D 모델(GLB) 넣고 종류 필터를 아이콘 버튼으로
 - 크게 보기에서 좌우로 이전/다음 이미지 보기
-
-### 1.13.2 (2026-11-26)
-
-[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.13.2)
-
-#### 새 기능
-- 오래된 앱 실행 차단을 없애고 자동 업데이트로만 업데이트
-- 헤더 MCP 메뉴를 APP으로 바꾸고 버전 표기 + 지금 업데이트(강제 업데이트) 추가
-- 헤더 앱 메뉴를 Admaker로 바꾸고 맨 앞(파일 왼쪽)으로 이동
 <!-- releases:end -->
 
 ## 라이선스
