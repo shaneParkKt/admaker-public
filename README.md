@@ -41,6 +41,19 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 새 버전이 나올 때마다 아래에 변경 사항이 자동으로 추가됩니다 (최근 10개). 전체 기록은 [Releases](https://github.com/shaneParkKt/admaker-public/releases)에서 볼 수 있습니다.
 
 <!-- releases:start -->
+### 1.14.8 (2026-12-15)
+
+[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.8)
+
+#### 새 기능
+- 'ADMAKER로 만들어진 영상' 섹션 + 바로 재생 창
+
+#### 버그 수정
+- 도구 설명 따옴표 때문에 앱이 켜지지 않던 문제
+- 'ADMAKER로 만들어진 영상' 제목 아이콘을 favicon 로고로
+- 불러오지 못한 미디어의 '불러오는 중' 표시가 끝나지 않던 문제
+- 확인 팝업이 휑해 보이지 않게 레이아웃·설명 보강
+
 ### 1.14.7 (2026-12-14)
 
 [다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.7)
@@ -111,16 +124,6 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 #### 버그 수정
 - 링크 재발급·권한 변경 시 이전 링크 끄기, 받은 공유 프로젝트 대시보드 삭제
 - 주인이 링크를 재발급해도 자기 프로젝트에서 쫓겨나지 않게
-
-### 1.13.6 (2026-11-28)
-
-[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.13.6)
-
-#### 새 기능
-- 미리보기 프록시 하드웨어 디코딩, 재생 위치 우선 순서, 앱 큰 파일 브라우저 변환 막기
-- 앱 미리보기 프록시 키프레임 1초(원본 fps 기준), 비트레이트 3.5Mbps
-- 앱에서 타임라인 썸네일을 앱 ffmpeg으로 뽑고 디스크에 캐시
-- 앱 화면 JS 힙 상한을 PC 메모리에 맞춤 (4GB 이하 2GB, 8GB 이하 3GB)
 <!-- releases:end -->
 
 ## 라이선스
