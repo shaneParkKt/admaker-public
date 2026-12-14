@@ -41,6 +41,15 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 새 버전이 나올 때마다 아래에 변경 사항이 자동으로 추가됩니다 (최근 10개). 전체 기록은 [Releases](https://github.com/shaneParkKt/admaker-public/releases)에서 볼 수 있습니다.
 
 <!-- releases:start -->
+### 1.14.6 (2026-12-14)
+
+[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.6)
+
+#### 버그 수정
+- 3D 모델 방법 선택 카드 필수 + Sculta 패키지 동봉
+- Blender도 3D 방법 카드에서 고른 뒤에만 + 카드 선택 유지
+- 해외 접속 차단 화면에서 소개 페이지·법적 문서 열기 (구글 OAuth 검수)
+
 ### 1.14.5 (2026-12-11)
 
 [다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.5)
@@ -122,14 +131,6 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 - 소개 페이지 형태를 화면 크기 대신 주소로 결정
 - 파일·공유 메뉴의 '광고' 표기를 '프로젝트'로 변경
 - 다른 PC·탭의 최신 저장본을 옛 화면으로 덮어쓰지 않게 저장 충돌 처리
-
-### 1.13.3 (2026-11-26)
-
-[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.13.3)
-
-#### 새 기능
-- 작업 폴더에 3D 모델(GLB) 넣고 종류 필터를 아이콘 버튼으로
-- 크게 보기에서 좌우로 이전/다음 이미지 보기
 <!-- releases:end -->
 
 ## 라이선스
