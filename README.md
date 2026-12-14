@@ -41,6 +41,14 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 새 버전이 나올 때마다 아래에 변경 사항이 자동으로 추가됩니다 (최근 10개). 전체 기록은 [Releases](https://github.com/shaneParkKt/admaker-public/releases)에서 볼 수 있습니다.
 
 <!-- releases:start -->
+### 1.14.7 (2026-12-14)
+
+[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.7)
+
+#### 버그 수정
+- 성과 상세에서 같은 플랫폼에 여러 번 올린 영상 구분
+- 유튜브 분석 시간 초과 — 백그라운드 작업으로 이어 받기
+
 ### 1.14.6 (2026-12-14)
 
 [다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.6)
@@ -113,24 +121,6 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 - 앱 미리보기 프록시 키프레임 1초(원본 fps 기준), 비트레이트 3.5Mbps
 - 앱에서 타임라인 썸네일을 앱 ffmpeg으로 뽑고 디스크에 캐시
 - 앱 화면 JS 힙 상한을 PC 메모리에 맞춤 (4GB 이하 2GB, 8GB 이하 3GB)
-
-### 1.13.5 (2026-11-28)
-
-[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.13.5)
-
-#### 새 기능
-- SNS 업로드용 영상은 다운로드 없이 만들어 바로 올리기
-- 로그인 전 서비스 소개 페이지와 /login 분리
-- 헤더 로그인 옆에 데스크톱 앱 받기 버튼 추가
-- 리캡 장면 조각을 키프레임 복사로 빠르게 자르고 대용량 기준을 100MB로
-- 소개 책에 Agent·MCP, 공유, 유튜브 업로드·성과 관리 쪽 보강
-- 앱 화면 멈춤 기록·복구, 원본 정보 캐시, 오디오 파형을 앱 ffmpeg으로
-
-#### 버그 수정
-- MCP(Agent) 작업 중에도 패널·팝업·미리보기 열고 닫기 허용 — 생성·편집만 막기
-- 소개 페이지 형태를 화면 크기 대신 주소로 결정
-- 파일·공유 메뉴의 '광고' 표기를 '프로젝트'로 변경
-- 다른 PC·탭의 최신 저장본을 옛 화면으로 덮어쓰지 않게 저장 충돌 처리
 <!-- releases:end -->
 
 ## 라이선스
