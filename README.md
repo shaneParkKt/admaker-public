@@ -41,6 +41,16 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 새 버전이 나올 때마다 아래에 변경 사항이 자동으로 추가됩니다 (최근 10개). 전체 기록은 [Releases](https://github.com/shaneParkKt/admaker-public/releases)에서 볼 수 있습니다.
 
 <!-- releases:start -->
+### 1.15.0 (2026-12-15)
+
+[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.15.0)
+
+#### 새 기능
+- 'ADMAKER로 만들어진 영상' 공개/비공개 표기
+
+#### 기타
+- 대시보드 왼쪽 사이드바 항상 접힘 상태로 고정
+
 ### 1.14.8 (2026-12-15)
 
 [다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.8)
@@ -116,14 +126,6 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 
 #### 버그 수정
 - 머지에서 빠진 프로 편집 MCP 도구 11종 다시 넣기
-
-### 1.13.7 (2026-11-29)
-
-[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.13.7)
-
-#### 버그 수정
-- 링크 재발급·권한 변경 시 이전 링크 끄기, 받은 공유 프로젝트 대시보드 삭제
-- 주인이 링크를 재발급해도 자기 프로젝트에서 쫓겨나지 않게
 <!-- releases:end -->
 
 ## 라이선스
