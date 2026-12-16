@@ -41,6 +41,22 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 새 버전이 나올 때마다 아래에 변경 사항이 자동으로 추가됩니다 (최근 10개). 전체 기록은 [Releases](https://github.com/shaneParkKt/admaker-public/releases)에서 볼 수 있습니다.
 
 <!-- releases:start -->
+### 1.15.1 (2026-12-16)
+
+[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.15.1)
+
+#### 새 기능
+- 왼쪽 ADMAKER 메뉴 + 광고 리스트 정렬(이름순·수정순·생성순)
+- ADMAKER 메뉴 아이콘을 플레이(세모) 아이콘으로
+- 즐겨찾기 버튼 정리 + ADMAKER 영상 정렬·검색
+- 파일 메뉴 이전 버전으로 되돌리기
+
+#### 버그 수정
+- SNS 업로드 화면 문서 전체 스크롤 수정
+- 프로젝트 불러오는 중 MCP 편집 명령이 빈 새 프로젝트를 만들어 이동하지 않게
+- 긴 한글 파일명 저장 실패 (ENAMETOOLONG) 수정
+- 긴 이름 이미지 작업 폴더 저장 실패 + 대시보드 admaker-local:// 영상 오류
+
 ### 1.15.0 (2026-12-15)
 
 [다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.15.0)
@@ -116,16 +132,6 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 
 #### 기타
 - 안정성 개선 및 버그 수정
-
-### 1.14.0 (2026-11-29)
-
-[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.0)
-
-#### 새 기능
-- 같이 편집 중인 공유 링크 헤더에 안전한 메뉴 노출
-
-#### 버그 수정
-- 머지에서 빠진 프로 편집 MCP 도구 11종 다시 넣기
 <!-- releases:end -->
 
 ## 라이선스
