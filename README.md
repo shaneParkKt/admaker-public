@@ -41,6 +41,16 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 새 버전이 나올 때마다 아래에 변경 사항이 자동으로 추가됩니다 (최근 10개). 전체 기록은 [Releases](https://github.com/shaneParkKt/admaker-public/releases)에서 볼 수 있습니다.
 
 <!-- releases:start -->
+### 1.15.2 (2026-12-17)
+
+[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.15.2)
+
+#### 버그 수정
+- 유튜브를 Agent·MCP에서 빼고 소개 페이지 Agent·MCP 내용 제거 (구글 유튜브 검수)
+- Agent 유튜브 올리기 기능 되돌리기 (소개 페이지 Agent·MCP 제거는 유지)
+- SNS 채널 연결 해제 확인 문구에 30일 안 재연결 시 성과 유지 안내
+- SNS 업로드 성과·기록을 지금 연결한 채널 기준으로 보여 주기
+
 ### 1.15.1 (2026-12-16)
 
 [다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.15.1)
@@ -122,13 +132,6 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 ### 1.14.2 (2026-11-30)
 
 [다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.2)
-
-#### 기타
-- 안정성 개선 및 버그 수정
-
-### 1.14.1 (2026-11-30)
-
-[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.1)
 
 #### 기타
 - 안정성 개선 및 버그 수정
