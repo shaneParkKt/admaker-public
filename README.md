@@ -41,6 +41,14 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 새 버전이 나올 때마다 아래에 변경 사항이 자동으로 추가됩니다 (최근 10개). 전체 기록은 [Releases](https://github.com/shaneParkKt/admaker-public/releases)에서 볼 수 있습니다.
 
 <!-- releases:start -->
+### 1.15.3 (2026-12-18)
+
+[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.15.3)
+
+#### 버그 수정
+- 한 번에 뜬 선택 카드 여러 장이 같이 골라지던 문제
+- 대시보드 유튜브 영상은 공개된 것만 보여 주기
+
 ### 1.15.2 (2026-12-17)
 
 [다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.15.2)
@@ -125,13 +133,6 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 ### 1.14.3 (2026-12-10)
 
 [다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.3)
-
-#### 기타
-- 안정성 개선 및 버그 수정
-
-### 1.14.2 (2026-11-30)
-
-[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.2)
 
 #### 기타
 - 안정성 개선 및 버그 수정
