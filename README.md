@@ -41,6 +41,25 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 새 버전이 나올 때마다 아래에 변경 사항이 자동으로 추가됩니다 (최근 10개). 전체 기록은 [Releases](https://github.com/shaneParkKt/admaker-public/releases)에서 볼 수 있습니다.
 
 <!-- releases:start -->
+### 1.15.4 (2026-12-22)
+
+[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.15.4)
+
+#### 새 기능
+- 조정 탭 프리셋·LUT 한 목록 + LUT 불러오기, 효과 썸네일 자체 렌더로 교체
+- 왼쪽 레일 8개 묶음 + 패널 위 AI 탭, 모자이크 패널 단계화
+- 왼쪽 패널 안쪽을 목업대로 (만들기 방식 탭·템플릿 칩·찾기 칩·AI로 만들기·효과 칩·오디오 파형)
+- 스튜디오 패널 목업 맞춤 (효과 더보기·모자이크 하단 버튼·텍스트·AI 생성창·썸네일 캐시)
+- 자막 탭 목업 맞춤, 오디오 재생 버튼 색·생성창 스크롤 정리
+- 효과 4묶음·묶음 보기 더보기 제거, 모자이크 고급 정리
+- step-lockup·smear-exit 텍스트 효과 + 쇼츠 메신저 창·속마음 글자 층
+- 효과음은 생성 전에 기본 라이브러리부터 찾기
+
+#### 버그 수정
+- 이미지 패널을 Pixabay 검색으로 로드
+- 검색 결과 없음의 AI로 만들기를 낮은 버튼으로
+- 상단 메뉴 드롭다운 항목 이름 잘림
+
 ### 1.15.3 (2026-12-18)
 
 [다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.15.3)
@@ -129,13 +148,6 @@ Admaker 는 상품·매장 정보만 넣으면 광고 기획안, 장면 구성, 
 
 #### 버그 수정
 - MCP 바로 올리기는 SNS 업로드 창으로 + 바뀐 프로젝트는 새로 만들어 올리기
-
-### 1.14.3 (2026-12-10)
-
-[다운로드](https://github.com/shaneParkKt/admaker-public/releases/tag/admaker-app-v1.14.3)
-
-#### 기타
-- 안정성 개선 및 버그 수정
 <!-- releases:end -->
 
 ## 라이선스
